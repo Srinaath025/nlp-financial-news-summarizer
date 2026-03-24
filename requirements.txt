@@ -1,0 +1,13 @@
+streamlit
+transformers>=4.40.0
+sentence-transformers
+spacy==3.7.5
+pydantic==2.9.2
+confection==0.1.5
+networkx
+rouge-score
+pandas
+scikit-learn
+torch
+plotly
+python-dotenv
